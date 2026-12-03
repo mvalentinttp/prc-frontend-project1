@@ -1,34 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bungee+Outline&family=Neonderthaw&family=Quicksand:wght@300..700&family=Story+Script&family=Tilt+Neon&display=swap');
-
-:root {
-  /* Core Backgrounds & Surfaces (Dark Mode Default) */
-  --bg-primary: #06141B;        /* Abyssal Navy - Main page background */
-  --bg-surface: #11212D;        /* Pelagic Slate - Cards, navbars, modals */
-  
-  /* Brand & Accent Colors */
-  --brand-primary: #254E58;     /* Great White Teal - Headers, secondary buttons */
-  --accent-primary: #38BDF8;    /* Biolume Cyan - Primary CTAs, links, highlights */
-  --accent-secondary: #F97316;  /* Coral Warning - Alerts, badges, urgent actions */
-
-  /* Typography & Borders */
-  --text-primary: #F0F9FF;      /* Seafoam White - Main headlines & body copy */
-  --text-muted: #94A3B8;        /* Silver Fin - Captions, subtitles, metadata */
-  --border-subtle: rgba(148, 163, 184, 0.2);
-
-  /* Light Mode Reference Tokens */
-  --bg-light: #F8FAFC;          /* Sandy Shallows */
-  --text-dark: #0F172A;         /* Deep Trench */
-}
-
-/* Optional: Add class="light-theme" to <body> for a light mode toggle */
-body.light-theme {
-  --bg-primary: var(--bg-light);
-  --bg-surface: #FFFFFF;
-  --text-primary: var(--text-dark);
-  --text-muted: #475569;
-  --accent-primary: #0284C7;    /* Slightly deeper cyan for light-mode contrast */
-  --border-subtle: rgba(15, 23, 42, 0.12);
-}
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Lato:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
   margin: 0;
@@ -37,8 +7,21 @@ body.light-theme {
 main {
   max-width: 600px;
   margin: 0 auto;
+  font-family: 'Lato', sans-serif;
 }
 
 h1 {
+  font-family: 'Alata', sans-serif;
   text-align: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  text-align: right;
+  font-style: italic;
+  margin-top: 0.5em;
 }
